@@ -188,8 +188,27 @@ footer {
   font-size: .8125rem;
   color: #566884;
   text-align: center;
-  letter-spacing: .05em;
+  line-height: 1.6;
+  letter-spacing: .025em;
 }
+
+footer p { color: var(--ink); font-weight: 400; }
+
+footer address {
+  display: flex;
+  justify-content: center;
+  gap: .375rem 1rem;
+  margin-top: .375rem;
+  font-style: normal;
+}
+
+footer a {
+  color: var(--ink);
+  text-underline-offset: .2em;
+  text-decoration-color: #a5b6d1;
+}
+
+footer a:hover { text-decoration-color: currentColor; }
 
 @media (max-width: 64rem) {
   .hero::before {
@@ -217,4 +236,5 @@ footer {
   .product img { width: 72px; height: 72px; }
   .visit { margin: 0; }
   h3 { font-size: 2.375rem; }
+  footer address { flex-direction: column; align-items: center; }
 }
